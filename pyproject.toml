@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-user-profiles"
 version = "2.0.0"
-description = "Private ComfyUI profiles with their own folders, encrypted while locked"
+description = "Password-protected profiles for ComfyUI. Each profile has its own input and output folders, and its files are encrypted (AES-256-GCM) whenever it is locked. Includes a lock screen, automatic locking after inactivity, and crash recovery that encrypts files left open."
 readme = "README.md"
 license = {file = "LICENSE"}
 requires-python = ">=3.10"
@@ -30,6 +30,8 @@ Issues = "https://github.com/femanzo/comfyui-user-profiles/issues"
 [tool.comfy]
 PublisherId = "femanzo"
 DisplayName = "User Profiles"
+Icon = "https://raw.githubusercontent.com/femanzo/comfyui-user-profiles/master/assets/icon.png"
+Banner = "https://raw.githubusercontent.com/femanzo/comfyui-user-profiles/master/assets/banner.png"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

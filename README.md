@@ -1,3 +1,5 @@
+![ComfyUI User Profiles](assets/banner.png)
+
 # ComfyUI User Profiles
 
 Private profiles for a ComfyUI installation that more than one person, or more than one project, uses. Each profile has its own input and output folders. Add a password, and the files in those folders are encrypted whenever the profile is locked.
