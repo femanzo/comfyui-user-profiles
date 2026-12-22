@@ -1,6 +1,6 @@
 [project]
 name = "comfyui-user-profiles"
-version = "2.0.0"
+version = "2.0.1"
 description = "Password-protected profiles for ComfyUI. Each profile has its own input and output folders, and its files are encrypted (AES-256-GCM) whenever it is locked. Includes a lock screen, automatic locking after inactivity, and crash recovery that encrypts files left open."
 readme = "README.md"
 license = {file = "LICENSE"}
